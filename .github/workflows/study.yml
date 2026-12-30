@@ -1,0 +1,33 @@
+name: Reproduce pilot
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        python: ["3.10", "3.12", "3.14"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Run tests
+        run: python -m unittest discover -v
+      - name: Rebuild the pilot on the reference interpreter
+        if: matrix.python == '3.12'
+        run: |
+          python experiment.py --out "$RUNNER_TEMP/replication"
+          diff results/trials.csv "$RUNNER_TEMP/replication/trials.csv"
+          diff results/summary.csv "$RUNNER_TEMP/replication/summary.csv"
+          python figure.py
+          git diff --exit-code -- docs/recovery.svg

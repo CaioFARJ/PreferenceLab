@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 665" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="title description">
+  <title id="title">How often did the estimated top three match the full ballots?</title>
+  <desc id="description">Six panels compare uniform and adaptive sampling at four survey sizes. Data are in results/summary.csv. Each curve reports point estimates, without requiring confidence bounds.</desc>
+  <rect width="100%" height="100%" fill="#fbfaf6" />
+  <text x="35" y="47" fill="#163348" font-size="28" font-weight="700" text-anchor="start">Did the survey recover the right three proposals?</text>
+  <text x="36" y="78" fill="#516577" font-size="16" font-weight="400" text-anchor="start">Exact matches with the full rankings across 50 runs per panel and strategy.</text>
+  <line x1="36" x2="75" y1="111" y2="111" stroke="#007664" stroke-width="3" />
+  <circle cx="55" cy="111" r="5" fill="#007664" />
+  <text x="85" y="116" fill="#007664" font-size="15" font-weight="700" text-anchor="start">Uniform</text>
+  <line x1="186" x2="225" y1="111" y2="111" stroke="#b1411b" stroke-width="3" stroke-dasharray="6 4" />
+  <rect x="201" y="107" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <text x="235" y="116" fill="#b1411b" font-size="15" font-weight="700" text-anchor="start">Adaptive</text>
+  <text x="1016" y="116" fill="#516577" font-size="14" font-weight="400" text-anchor="end">Each voter draw supplies two linked answers</text>
+  <line x1="35" x2="1020" y1="136" y2="136" stroke="#cdd6d9" stroke-width="1" />
+  <text x="236" y="171" fill="#163348" font-size="18" font-weight="700" text-anchor="middle">5% minority</text>
+  <text x="115" y="204" fill="#163348" font-size="15" font-weight="700" text-anchor="start">Popularity</text>
+  <line x1="115" x2="358" y1="221" y2="221" stroke="#cbd6d7" stroke-width="1" />
+  <text x="104" y="226" fill="#516577" font-size="13" font-weight="400" text-anchor="end">100%</text>
+  <line x1="115" x2="358" y1="287" y2="287" stroke="#cbd6d7" stroke-width="1" />
+  <text x="104" y="292" fill="#516577" font-size="13" font-weight="400" text-anchor="end">50%</text>
+  <line x1="115" x2="358" y1="353" y2="353" stroke="#cbd6d7" stroke-width="1" />
+  <text x="104" y="358" fill="#516577" font-size="13" font-weight="400" text-anchor="end">0%</text>
+  <text x="115" y="378" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">500</text>
+  <text x="196" y="378" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">2k</text>
+  <text x="277" y="378" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">8k</text>
+  <text x="358" y="378" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">32k</text>
+  <line x1="115" x2="196" y1="276.44" y2="228.92" stroke="#007664" stroke-width="3" />
+  <line x1="196" x2="277" y1="228.92" y2="223.64" stroke="#007664" stroke-width="3" />
+  <line x1="277" x2="358" y1="223.64" y2="221.0" stroke="#007664" stroke-width="3" />
+  <circle cx="115" cy="276.44" r="5" fill="#007664" />
+  <circle cx="196" cy="228.92" r="5" fill="#007664" />
+  <circle cx="277" cy="223.64" r="5" fill="#007664" />
+  <circle cx="358" cy="221.0" r="5" fill="#007664" />
+  <line x1="115" x2="196" y1="252.68" y2="231.56" stroke="#b1411b" stroke-width="3" stroke-dasharray="6 4" />
+  <line x1="196" x2="277" y1="231.56" y2="223.64" stroke="#b1411b" stroke-width="3" stroke-dasharray="6 4" />
+  <line x1="277" x2="358" y1="223.64" y2="221.0" stroke="#b1411b" stroke-width="3" stroke-dasharray="6 4" />
+  <rect x="111" y="248.68" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <rect x="192" y="227.56" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <rect x="273" y="219.64" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <rect x="354" y="217.0" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <text x="115" y="417" fill="#163348" font-size="15" font-weight="700" text-anchor="start">Divisiveness</text>
+  <line x1="115" x2="358" y1="434" y2="434" stroke="#cbd6d7" stroke-width="1" />
+  <text x="104" y="439" fill="#516577" font-size="13" font-weight="400" text-anchor="end">100%</text>
+  <line x1="115" x2="358" y1="500" y2="500" stroke="#cbd6d7" stroke-width="1" />
+  <text x="104" y="505" fill="#516577" font-size="13" font-weight="400" text-anchor="end">50%</text>
+  <line x1="115" x2="358" y1="566" y2="566" stroke="#cbd6d7" stroke-width="1" />
+  <text x="104" y="571" fill="#516577" font-size="13" font-weight="400" text-anchor="end">0%</text>
+  <text x="115" y="591" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">500</text>
+  <text x="196" y="591" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">2k</text>
+  <text x="277" y="591" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">8k</text>
+  <text x="358" y="591" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">32k</text>
+  <line x1="115" x2="196" y1="566.0" y2="566.0" stroke="#007664" stroke-width="3" />
+  <line x1="196" x2="277" y1="566.0" y2="552.8" stroke="#007664" stroke-width="3" />
+  <line x1="277" x2="358" y1="552.8" y2="515.84" stroke="#007664" stroke-width="3" />
+  <circle cx="115" cy="566.0" r="5" fill="#007664" />
+  <circle cx="196" cy="566.0" r="5" fill="#007664" />
+  <circle cx="277" cy="552.8" r="5" fill="#007664" />
+  <circle cx="358" cy="515.84" r="5" fill="#007664" />
+  <line x1="115" x2="196" y1="560.72" y2="552.8" stroke="#b1411b" stroke-width="3" stroke-dasharray="6 4" />
+  <line x1="196" x2="277" y1="552.8" y2="552.8" stroke="#b1411b" stroke-width="3" stroke-dasharray="6 4" />
+  <line x1="277" x2="358" y1="552.8" y2="539.6" stroke="#b1411b" stroke-width="3" stroke-dasharray="6 4" />
+  <rect x="111" y="556.72" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <rect x="192" y="548.8" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <rect x="273" y="548.8" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <rect x="354" y="535.6" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <text x="554" y="171" fill="#163348" font-size="18" font-weight="700" text-anchor="middle">20% minority</text>
+  <text x="433" y="204" fill="#163348" font-size="15" font-weight="700" text-anchor="start">Popularity</text>
+  <line x1="433" x2="676" y1="221" y2="221" stroke="#cbd6d7" stroke-width="1" />
+  <text x="422" y="226" fill="#516577" font-size="13" font-weight="400" text-anchor="end">100%</text>
+  <line x1="433" x2="676" y1="287" y2="287" stroke="#cbd6d7" stroke-width="1" />
+  <text x="422" y="292" fill="#516577" font-size="13" font-weight="400" text-anchor="end">50%</text>
+  <line x1="433" x2="676" y1="353" y2="353" stroke="#cbd6d7" stroke-width="1" />
+  <text x="422" y="358" fill="#516577" font-size="13" font-weight="400" text-anchor="end">0%</text>
+  <text x="433" y="378" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">500</text>
+  <text x="514" y="378" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">2k</text>
+  <text x="595" y="378" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">8k</text>
+  <text x="676" y="378" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">32k</text>
+  <line x1="433" x2="514" y1="279.08" y2="260.6" stroke="#007664" stroke-width="3" />
+  <line x1="514" x2="595" y1="260.6" y2="260.6" stroke="#007664" stroke-width="3" />
+  <line x1="595" x2="676" y1="260.6" y2="239.48" stroke="#007664" stroke-width="3" />
+  <circle cx="433" cy="279.08" r="5" fill="#007664" />
+  <circle cx="514" cy="260.6" r="5" fill="#007664" />
+  <circle cx="595" cy="260.6" r="5" fill="#007664" />
+  <circle cx="676" cy="239.48" r="5" fill="#007664" />
+  <line x1="433" x2="514" y1="273.8" y2="244.76" stroke="#b1411b" stroke-width="3" stroke-dasharray="6 4" />
+  <line x1="514" x2="595" y1="244.76" y2="255.32" stroke="#b1411b" stroke-width="3" stroke-dasharray="6 4" />
+  <line x1="595" x2="676" y1="255.32" y2="242.12" stroke="#b1411b" stroke-width="3" stroke-dasharray="6 4" />
+  <rect x="429" y="269.8" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <rect x="510" y="240.76" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <rect x="591" y="251.32" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <rect x="672" y="238.12" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <text x="433" y="417" fill="#163348" font-size="15" font-weight="700" text-anchor="start">Divisiveness</text>
+  <line x1="433" x2="676" y1="434" y2="434" stroke="#cbd6d7" stroke-width="1" />
+  <text x="422" y="439" fill="#516577" font-size="13" font-weight="400" text-anchor="end">100%</text>
+  <line x1="433" x2="676" y1="500" y2="500" stroke="#cbd6d7" stroke-width="1" />
+  <text x="422" y="505" fill="#516577" font-size="13" font-weight="400" text-anchor="end">50%</text>
+  <line x1="433" x2="676" y1="566" y2="566" stroke="#cbd6d7" stroke-width="1" />
+  <text x="422" y="571" fill="#516577" font-size="13" font-weight="400" text-anchor="end">0%</text>
+  <text x="433" y="591" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">500</text>
+  <text x="514" y="591" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">2k</text>
+  <text x="595" y="591" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">8k</text>
+  <text x="676" y="591" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">32k</text>
+  <line x1="433" x2="514" y1="560.72" y2="542.24" stroke="#007664" stroke-width="3" />
+  <line x1="514" x2="595" y1="542.24" y2="463.04" stroke="#007664" stroke-width="3" />
+  <line x1="595" x2="676" y1="463.04" y2="434.0" stroke="#007664" stroke-width="3" />
+  <circle cx="433" cy="560.72" r="5" fill="#007664" />
+  <circle cx="514" cy="542.24" r="5" fill="#007664" />
+  <circle cx="595" cy="463.04" r="5" fill="#007664" />
+  <circle cx="676" cy="434.0" r="5" fill="#007664" />
+  <line x1="433" x2="514" y1="558.08" y2="534.32" stroke="#b1411b" stroke-width="3" stroke-dasharray="6 4" />
+  <line x1="514" x2="595" y1="534.32" y2="489.44" stroke="#b1411b" stroke-width="3" stroke-dasharray="6 4" />
+  <line x1="595" x2="676" y1="489.44" y2="447.2" stroke="#b1411b" stroke-width="3" stroke-dasharray="6 4" />
+  <rect x="429" y="554.08" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <rect x="510" y="530.32" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <rect x="591" y="485.44" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <rect x="672" y="443.2" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <text x="872" y="171" fill="#163348" font-size="18" font-weight="700" text-anchor="middle">40% minority</text>
+  <text x="751" y="204" fill="#163348" font-size="15" font-weight="700" text-anchor="start">Popularity</text>
+  <line x1="751" x2="994" y1="221" y2="221" stroke="#cbd6d7" stroke-width="1" />
+  <text x="740" y="226" fill="#516577" font-size="13" font-weight="400" text-anchor="end">100%</text>
+  <line x1="751" x2="994" y1="287" y2="287" stroke="#cbd6d7" stroke-width="1" />
+  <text x="740" y="292" fill="#516577" font-size="13" font-weight="400" text-anchor="end">50%</text>
+  <line x1="751" x2="994" y1="353" y2="353" stroke="#cbd6d7" stroke-width="1" />
+  <text x="740" y="358" fill="#516577" font-size="13" font-weight="400" text-anchor="end">0%</text>
+  <text x="751" y="378" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">500</text>
+  <text x="832" y="378" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">2k</text>
+  <text x="913" y="378" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">8k</text>
+  <text x="994" y="378" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">32k</text>
+  <line x1="751" x2="832" y1="239.48" y2="221.0" stroke="#007664" stroke-width="3" />
+  <line x1="832" x2="913" y1="221.0" y2="221.0" stroke="#007664" stroke-width="3" />
+  <line x1="913" x2="994" y1="221.0" y2="221.0" stroke="#007664" stroke-width="3" />
+  <circle cx="751" cy="239.48" r="5" fill="#007664" />
+  <circle cx="832" cy="221.0" r="5" fill="#007664" />
+  <circle cx="913" cy="221.0" r="5" fill="#007664" />
+  <circle cx="994" cy="221.0" r="5" fill="#007664" />
+  <line x1="751" x2="832" y1="244.76" y2="221.0" stroke="#b1411b" stroke-width="3" stroke-dasharray="6 4" />
+  <line x1="832" x2="913" y1="221.0" y2="221.0" stroke="#b1411b" stroke-width="3" stroke-dasharray="6 4" />
+  <line x1="913" x2="994" y1="221.0" y2="221.0" stroke="#b1411b" stroke-width="3" stroke-dasharray="6 4" />
+  <rect x="747" y="240.76" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <rect x="828" y="217.0" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <rect x="909" y="217.0" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <rect x="990" y="217.0" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <text x="751" y="417" fill="#163348" font-size="15" font-weight="700" text-anchor="start">Divisiveness</text>
+  <line x1="751" x2="994" y1="434" y2="434" stroke="#cbd6d7" stroke-width="1" />
+  <text x="740" y="439" fill="#516577" font-size="13" font-weight="400" text-anchor="end">100%</text>
+  <line x1="751" x2="994" y1="500" y2="500" stroke="#cbd6d7" stroke-width="1" />
+  <text x="740" y="505" fill="#516577" font-size="13" font-weight="400" text-anchor="end">50%</text>
+  <line x1="751" x2="994" y1="566" y2="566" stroke="#cbd6d7" stroke-width="1" />
+  <text x="740" y="571" fill="#516577" font-size="13" font-weight="400" text-anchor="end">0%</text>
+  <text x="751" y="591" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">500</text>
+  <text x="832" y="591" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">2k</text>
+  <text x="913" y="591" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">8k</text>
+  <text x="994" y="591" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">32k</text>
+  <line x1="751" x2="832" y1="563.36" y2="523.76" stroke="#007664" stroke-width="3" />
+  <line x1="832" x2="913" y1="523.76" y2="439.28" stroke="#007664" stroke-width="3" />
+  <line x1="913" x2="994" y1="439.28" y2="434.0" stroke="#007664" stroke-width="3" />
+  <circle cx="751" cy="563.36" r="5" fill="#007664" />
+  <circle cx="832" cy="523.76" r="5" fill="#007664" />
+  <circle cx="913" cy="439.28" r="5" fill="#007664" />
+  <circle cx="994" cy="434.0" r="5" fill="#007664" />
+  <line x1="751" x2="832" y1="558.08" y2="521.12" stroke="#b1411b" stroke-width="3" stroke-dasharray="6 4" />
+  <line x1="832" x2="913" y1="521.12" y2="457.76" stroke="#b1411b" stroke-width="3" stroke-dasharray="6 4" />
+  <line x1="913" x2="994" y1="457.76" y2="434.0" stroke="#b1411b" stroke-width="3" stroke-dasharray="6 4" />
+  <rect x="747" y="554.08" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <rect x="828" y="517.12" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <rect x="909" y="453.76" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <rect x="990" y="430.0" width="8" height="8" fill="#fbfaf6" stroke="#b1411b" stroke-width="2.5" />
+  <text x="530" y="622" fill="#163348" font-size="15" font-weight="700" text-anchor="middle">Voter draws per survey  ·  logarithmic scale</text>
+  <text x="530" y="649" fill="#516577" font-size="14" font-weight="400" text-anchor="middle">These are point estimates. The interval rule can still leave a ranking unresolved.</text>
+</svg>
